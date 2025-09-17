@@ -1,0 +1,26 @@
+from django.db import models
+
+# Create your models here.
+
+from django.db import migrations, models
+
+
+class Migration(migrations.Migration):
+
+    initial = True
+
+    dependencies = [
+    ]
+
+    operations = [
+        migrations.CreateModel(
+            name='tarefa',
+            fields=[
+                ('professor', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='professor')),
+                ('titulo', models.CharField(max_length=200)),
+                ('descricao', models.TextField(blank=True, null=True)),
+                ('data_criacao', models.DateTimeField(auto_now_add=True)),
+                ('concluida', models.BooleanField(default=False)),
+            ],
+        ),
+    ]
